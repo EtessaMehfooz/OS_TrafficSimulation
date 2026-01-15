@@ -1,0 +1,16 @@
+.# General
+.DS_Store
+.vscode/
+
+# Build artifacts
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.log
+
+# SFML / binaries
+traffic_simulation
+
+
